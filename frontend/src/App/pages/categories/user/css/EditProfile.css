@@ -1,0 +1,26 @@
+/* Profile picture */
+.edit-profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+/* Card Styling */
+.edit-profile-container .card {
+  max-width: 700px;
+  margin: auto;
+  border-radius: 12px;
+}
+
+/* Button hover */
+.btn-warning:hover {
+  background: #ffca59 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .edit-profile-img {
+    width: 90px;
+    height: 90px;
+  }
+}

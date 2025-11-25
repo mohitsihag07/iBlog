@@ -1,0 +1,33 @@
+.about-section {
+  background: #fff;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 15px;
+  box-shadow: rgba(0,0,0,0.1) 0px 4px 12px;
+}
+
+.about-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-title span {
+  color: #ffae00;
+}
+
+.about-text {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 26px;
+  }
+}

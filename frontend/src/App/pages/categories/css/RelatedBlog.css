@@ -1,0 +1,11 @@
+/* Related Blog Images */
+.related-img {
+  height: 150px;
+  background-color: #eaeaea;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Heading spacing */
+.related-blogs h4 {
+  font-size: 24px;
+}

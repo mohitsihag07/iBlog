@@ -1,0 +1,35 @@
+/* Search Input */
+.search-input {
+  border-radius: 30px;
+  padding-left: 15px;
+  border: 1px solid #ffc851;
+}
+
+/* Links */
+.nav-link {
+  font-weight: 500;
+  padding: 8px 15px;
+}
+
+.nav-link:hover {
+  color: #ffae00 !important;
+}
+
+/* Navbar height */
+.navbar {
+  min-height: 70px;
+}
+
+.dropdown-menu {
+  color: #ffae00;
+}
+
+/* Mobile search bar spacing */
+.mobile-search input {
+  height: 38px;
+}
+
+/* Desktop search bar alignment */
+.desktop-search {
+  margin-top: -5px;
+}

@@ -1,0 +1,22 @@
+.tech-title {
+  font-weight: 700;
+  font-size: 30px;
+}
+
+/* Dummy Image Box */
+.tech-img {
+  height: 180px;
+  width: 100%;
+  background-color: #eaeaea;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tech-title {
+    font-size: 24px;
+  }
+
+  .tech-img {
+    height: 150px;
+  }
+}
