@@ -53,13 +53,13 @@ const Profile = () => {
           </Link>
         </div>
 
-        <div className="card shadow-sm p-4 mb-4">
+        {/* <div className="card shadow-sm p-4 mb-4">
           <Link to="/createblog" className="btn btn-warning text-white mb-3 ">
             Post a Blog
           </Link>
           <div className="row g-3">
           </div>
-        </div>
+        </div> */}
 
         {/* Profile Details */}
         <div className="card shadow-sm p-4 mb-4">
@@ -111,7 +111,22 @@ const Profile = () => {
 
         {/* User Blog List */}
         <div className="card shadow-sm p-4 mb-4">
-          <h4 className="section-title mb-3">Your Blogs</h4>
+          <div>
+  <div className="d-flex justify-content-between align-items-center mb-3">
+    <h5 className="section-title ">Your Blogs</h5>
+
+    <Link
+      to="/createblog"
+      className="btn btn-warning me-4 text-white"
+    >
+      + Create Blog
+    </Link>
+  </div>
+
+  <div className="row g-3">
+    {/* blogs here */}
+  </div>
+</div>
 
           <div className="row g-3">
             <UserBlogs />

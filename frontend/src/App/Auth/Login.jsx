@@ -7,6 +7,7 @@ function Login() {
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const navigate = useNavigate();
 
@@ -19,7 +20,7 @@ function Login() {
         email,
         password,
       });
-      alert("Logged in successfully!");
+      setMessage("✅ Login successful!");
 
 
       // --------- HERE IS THE FIX ----------
@@ -33,38 +34,52 @@ function Login() {
         navigate("/profile");
       }
     } catch (err) {
-      if (err.response) setError(err.response.data);
-      else setError("Something went wrong");
+      console.error("Login Error:", error);
+      setMessage(error.response?.data?.message || "❌ Something went wrong");
     }
   };
 
   return (
-    <div className='login-page'>
-      <form className='login' onSubmit={handleSubmit}>
-        <span className='admin'>Login</span>
+    <div className="login-page1">
+      <div className="card shadow login-card p-4">
+        <h4 className="text-center mb-3 text-warning fw-semibold">Login</h4>
 
-        <input
-          type="email"
-          placeholder='Enter your email'
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
+        <form onSubmit={handleSubmit}>
+          <div className="mb-3">
+            <input
+              type="email"
+              className="form-control"
+              placeholder="Enter your email"
+              value={email}
+              onChange={(e)=> setEmail(e.target.value)}
+              required
+            />
+          </div>
 
-        <input
-          type="password"
-          placeholder='Password'
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
+          <div className="mb-3">
+            <input
+              type="password"
+              className="form-control"
+              placeholder="Password"
+              value={password}
+              onChange={(e)=> setPassword(e.target.value)}
+              required
+            />
+          </div>
+          <br />
 
-        <button type="submit">Login</button>
+          <button type="submit" className="btn login btn-warning w-100 fw-semibold">
+            Login
+          </button> <br /><br />
+          <p className='text-center'>Don’t have an account? <Link to="/register">Register</Link></p>
 
-        <p>Don’t have an account? <Link to="/register">Register</Link></p>
-      </form>
+        </form>
+
+      </div>
     </div>
   );
 }
 
 export default Login;
+
+

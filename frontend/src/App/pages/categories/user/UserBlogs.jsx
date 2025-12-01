@@ -96,7 +96,7 @@ const UserBlogs = () => {
 
                   <div className="d-flex justify-content-between mt-3">
                     <button
-                      className="btn btn-sm btn-success"
+                      className="btn btn-sm btn-outline-success"
                       onClick={() =>
                         navigate(`/editblog/${blog.id}`, { state: { blog } })
                       }
@@ -105,7 +105,7 @@ const UserBlogs = () => {
                     </button>
 
                     <button
-                      className="btn btn-sm btn-danger"
+                      className="btn btn-sm btn-outline-danger"
                       onClick={() => handleDelete(blog.id)}
                     >
                       🗑 Delete

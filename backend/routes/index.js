@@ -1,6 +1,7 @@
 var express = require('express');
 var router = express.Router();
 
+const adminauthcontoller = require('../controller/Admin/authController');
 const authcontoller = require('../controller/App/authController');
 const usercontoller = require('../controller/App/userController');
 const contactscontoller = require('../controller/App/contactController');
@@ -12,7 +13,6 @@ const upload = require('../middleware/upload');
 
 router.post('/login', authcontoller.login);
 router.post('/signup', authcontoller.signUp);
-
 router.post('/updateuser', auth, usercontoller.updateUser);
 
 router.post('/createcontact', contactscontoller.createContact);
@@ -30,5 +30,8 @@ router.get("/relatedblogs/:id", blogcontroller.getRelatedBlogs);
 router.get("/blogs/paginated", auth, blogcontroller.getPaginatedBlogs);
 router.get("/blog/:id", blogcontroller.getBlogById);
 router.get("/myblogs/paginated", auth, blogcontroller.getMyBlogsPaginated);
+
+// Admin Routes
+router.post('/adminlogin', adminauthcontoller.login)
 
 module.exports = router;

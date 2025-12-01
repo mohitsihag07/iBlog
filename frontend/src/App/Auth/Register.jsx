@@ -35,14 +35,14 @@ function Register() {
 
       if (res.data.token) {
 
-  // Save token
-  localStorage.setItem("token", res.data.token);
+        // Save token
+        localStorage.setItem("token", res.data.token);
 
-  // Save entire user object
-  localStorage.setItem("user", JSON.stringify(res.data));
+        // Save entire user object
+        localStorage.setItem("user", JSON.stringify(res.data));
 
-  navigate("/profile");
-}
+        navigate("/profile");
+      }
 
     } catch (err) {
       if (err.response) setError(err.response.data);
@@ -51,67 +51,82 @@ function Register() {
   };
 
   return (
-    <div className="login-page">
-      <form className="login" onSubmit={handleRegister}>
-        <span className="admin">Register</span>
+    <div className="login-page1">
+      <div className="card shadow login-card p-4">
+        <h4 className="text-center mb-3 text-warning fw-semibold">Register</h4>
 
-        <input
-          type="text"
-          placeholder="First Name"
-          value={fname}
-          onChange={(e) => setFname(e.target.value)}
-          required
-        />
+        <form onSubmit={handleRegister}>
+          <div className="mb-3">
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="First Name"
+              value={fname}
+              onChange={(e) => setFname(e.target.value)}
+              required
+            />
 
-        <input
-          type="text"
-          placeholder="Last Name"
-          value={lname}
-          onChange={(e) => setLname(e.target.value)}
-          required
-        />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Last Name"
+              value={lname}
+              onChange={(e) => setLname(e.target.value)}
+              required
+            />
 
-        <input
-          type="date"
-          value={dob}
-          onChange={(e) => setDob(e.target.value)}
-          required
-        />
+            <input
+              type="date"
+              className="form-control mb-3"
+              value={dob}
+              onChange={(e) => setDob(e.target.value)}
+              required
+            />
 
-        <input
-          type="email"
-          placeholder="Enter your email"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          required
-        />
+            <input
+              type="email"
+              className="form-control mb-3"
+              placeholder="Enter your email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+            />
 
-        <input
-          type="text"
-          placeholder="Enter your phone"
-          value={phone}
-          onChange={(e) => setPhone(e.target.value)}
-          required
-        />
+            <input
+              type="text"
+              className="form-control mb-3"
+              placeholder="Enter your phone"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              required
+            />
 
-        <input
-          type="password"
-          placeholder="Enter Password"
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          required
-        />
+            <input
+              type="password"
+              className="form-control mb-3"
+              placeholder="Password"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+            />
 
-        <button type="submit">Register</button>
+          </div>
+          <br />
 
-        <p>
-          Already have an account? <Link to="/login">Login</Link>
-        </p>
 
-        {error && <p style={{ color: "red", marginTop: "10px" }}>{error}</p>}
-      </form>
+          <button type="submit" className="btn btn-warning w-100 fw-semibold">
+            Register
+          </button>
+          <br /><br />
+          <p className="text-center"> Already have an account? <Link to="/login">Login</Link></p>
+          {error && <p style={{ color: "red", marginTop: "10px" }}>{error}</p>}
+        </form>
+
+      </div>
     </div>
   );
 }
 
 export default Register;
+
+

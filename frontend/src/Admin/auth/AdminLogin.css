@@ -1,0 +1,19 @@
+.login-page {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("https://images.pexels.com/photos/5244024/pexels-photo-5244024.jpeg");
+    font-family: 'Poppins', sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.login-form {
+    background: transparent;
+}
+
+.login-card {
+    width: 350px;
+}

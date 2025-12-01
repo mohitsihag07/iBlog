@@ -1,127 +1,25 @@
-/* Hide scrollbar */
-body, html {
-    /* overflow: hidden; */
-    margin: 0;
-    padding: 0;
-}
-
-/* Main Page */
-.login-page {
+.login-page1 {
     height: 100vh;
     width: 100vw;
-    font-family: 'Poppins', sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
-    background: url("https://images.pexels.com/photos/811587/pexels-photo-811587.jpeg?cs=srgb&dl=pexels-fotios-photos-811587.jpg&fm=jpg");
+    background: url("https://images.pexels.com/photos/389818/pexels-photo-389818.jpeg");
+    font-family: 'Poppins', sans-serif;
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
-    padding: 20px;
-    box-sizing: border-box;
+
+}
+.login-form {
+    background: transparent;
 }
 
-/* Title */
-.admin {
-    font-size: 25px;
-    font-weight: 600;
-    color: #000000;
-}
-
-/* Login Form */
-.login {
+.login-card {
     width: 350px;
-    max-width: 100%;
-    background: #fcf3de;
-    padding: 35px 25px;
-    border-radius: 12px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    box-sizing: border-box;
 }
 
-/* Inputs */
-.login input {
-    width: 100%;                        /* FIXED */
-    padding: 12px;
-    border-radius: 8px;
-    color: #666464;
-    background-color: #ffffff;
-    border: 1px solid #ffde97;
-    font-size: 15px;
-    outline: none;
-    transition: 0.2s ease-in-out;
-    box-sizing: border-box;              /* FIXED */
-}
-
-.login input:focus {
-    border-color: #ffae00;
-    box-shadow: 0 0 5px rgba(255, 174, 0, 0.3);
-}
-
-/* Buttons */
-.login button {
-    width: 100%;
-    padding: 12px;
-    background: #ffae00;
-    color: #ffffff;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    cursor: pointer;
-    margin-top: 10px;
-    transition: 0.2s ease;
-}
-
-.login button:hover {
-    background: #fecc5e;
-    transform: translateY(-1px);
-}
-
-.login button:active {
-    transform: scale(0.98);
-}
-
-/* ------------------------------------ */
-/*      📱 MOBILE RESPONSIVE PART       */
-/* ------------------------------------ */
-
-@media (max-width: 768px) {
-    .login {
-        width: 90%;
-        padding: 30px 20px;
-    }
-
-    .admin {
-        font-size: 22px;
-    }
-
-    .login input,
-    .login button {
-        font-size: 14px;
-        padding: 10px 12px;
-    }
-}
-
-@media (max-width: 480px) {
-    .login {
-        width: 95%;
-        padding: 25px 18px;
-        gap: 12px;
-    }
-
-    .admin {
-        font-size: 20px;
-    }
-
-    .login input,
-    .login button {
-        font-size: 13px;
-    }
-
-    .login button {
-        padding: 10px;
-    }
+.login-card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important; /* optional */
 }

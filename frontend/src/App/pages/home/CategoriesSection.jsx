@@ -37,7 +37,7 @@ const CategoriesSection = () => {
 
       <div className="row g-4">
         {categories.map((cat, index) => (
-          <div className="col-6 col-md-4 col-lg-2" key={index}>
+          <div className="col-6  col-md-4 col-lg-2" key={index}>
             <Link to={cat.link} className="text-decoration-none">
               <div className="card border-0 shadow-sm">
                 <img

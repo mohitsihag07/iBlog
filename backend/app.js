@@ -25,6 +25,7 @@ app.use(cors());
 app.use(bodyParser.json());
 
 app.use('/uploads', express.static('uploads'));
+app.use('/admin', indexRouter);
 app.use('/app', indexRouter);
 app.use('/users', usersRouter);
 
