@@ -10,8 +10,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
-    "homepage": "https://mohitsihag07.github.io/blog"
-
+    "homepage": "https://mohitsihag07.github.io/iblog"
   },
   "dependencies": {
     "axios": "^1.13.2",
